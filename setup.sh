@@ -62,7 +62,8 @@ curl https://sh.rustup.rs -sSf | sh -s -- -y
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.5/install.sh | bash
 export NVM_DIR="$HOME/.nvm"
 . "$NVM_DIR/nvm.sh"
-nvm install 24
+nvm install node
+npm i -g typescript jsonlint prettier tree-sitter-cli
 
 # tree-sitter-cli
 apt-get install -y tree-sitter-cli
@@ -76,3 +77,9 @@ echo 'export PATH=/usr/local/texlive/$(date +%Y)/bin/x86_64-linux:$PATH' | tee -
 
 
 apt-get install -y latexmk
+
+# TODO
+# clang-format
+# prettier
+# biome
+# latexindent
