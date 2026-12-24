@@ -85,11 +85,13 @@ return {
 			-- C LSP
 			"clangd",
 			-- Python LSP
-			"basedpyright",
+			"pyright",
 			"ruff",
 			-- HTML
 			"emmet-ls",
 			"emmet-language-server",
+			-- TS
+			"tsc",
 		}
 
 		require("mason-tool-installer").setup({
